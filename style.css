@@ -1,42 +1,55 @@
 /* oh dear forgive me for this holy messiness */
 
 body {
-	background-color: #ffffff;
+	background-color: #f5f5f5;
 	font-family: sans-serif;
-	margin: 14px 0px;
+	margin: 0px 170px;
 }
 
 ul.nav {
 	color: #000000;
-	background-color: #f5f5f5;
 	list-style-type: none;
-	margin: -14px -5%;
-	padding: 0% 7%;
-	width: 3%;
-	height: 1000%;
+	/* -(horizontal padding) ÷ 2 - 170 = horizontal margin for this.*/
+	margin: 0px -200px;
+	padding: 0px 60px;
+	height: 100%;
 	position: fixed;
 	overflow: auto;
-	font-size: 14px;
-	border-right: 1px solid;
-	border-color: cornflowerblue;
+	font-size: 12px;
 }
 
-ul {
-	color: #000000;
-	margin: 0% 12.2%;
+div {
+	margin: 0px 0px;
+	padding: 10px 10px;
+	color: #ffffff;
 	font-size: 14px;
+	display: block;
+	border: 1px solid lightgreen;
+	background-color: cornflowerblue;
+
+}
+
+.main {
+	margin: 0px 0px;
+	background-color: #ffffff;
+	border: 1px solid cornflowerblue;
+	border-top: 0px none;
+	border-right: 0px none;
+	position: absolute;
+	left: 170px;
+	right: 0px;
+}
+
+.textnext2img {
+	display: flex;
+	align-items: top;
+	gap: 10px;
 }
 
 p {
-	margin: 0% 14%;
-	color: #000000;
-	font-size: 14px;
-}
-
-h1 {
-	position: fixed;
 	margin: 0px 0px;
 	color: #000000;
+	font-size: 14px;
 }
 
 .logo {
@@ -44,16 +57,11 @@ h1 {
 	height: auto;
 }
 
+
 h4 {
-	margin: 0% 14%;
+	margin: 0px 0px;
 	color: #000000;
 	font-size: 18px;
-}
-
-img {
-	margin: 0% 14%;
-	max-width: 100%;
-	height: auto;
 }
 
 a {
@@ -62,54 +70,34 @@ a {
 	margin-top: 1px;
 }
 
+.selected {
+	color: cornflowerblue;
+}
+
 a:hover {
 	background-color: #f0f0f0;
 	color: cornflowerblue;
 	text-decoration: none;
 }
 
-dd {
-	margin: 0% 0%;
-}	
-
+/* media queries */
 @media (orientation: portrait) {
 	body {
-		margin: 0px 0px;
+		margin: 0px 15px;
 	}
 	ul.nav {
 		position: static;
 		border-right: 0px;
-		margin: 0px 0px;
+		margin: 0px -15px;
 		padding: 10px 15px;
+		max-width: 100%;
 		width: 100%;
 		border-right: 0px none;
 		border-bottom: 1px solid cornflowerblue;
 	}
-
-	h1 {
-		position: static;
-		margin: 0px 10px;
+	
+	.main {
+		left: 0px;
 	}
-
-	p {
-		margin: 0px 15px;
-	}
-
-	h4 {
-		margin: 0px 15px;
-	}
-
-	img {
-		margin: 0px 15px;
-	}
-
-	ul {
-		margin: 0px 5px;
-	}
-
-	dd {
-		margin: 0px 5px;
-	}
-
 }
 

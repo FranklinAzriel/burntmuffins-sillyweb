@@ -68,17 +68,6 @@ a:hover {
 	text-decoration: none;
 }
 
-/* stupid gradience
-.gradient-button {
-	background: linear-gradient(to bottom, #ffffff, #cccccc);
-	color: #000000;
-	border: 1px solid;
-	border-color: #444444;
-	padding: 4px 10px;
-	display: block;
-}
-*/
-
 dd {
 	margin: 0% 0%;
 }	

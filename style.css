@@ -3,14 +3,14 @@
 body {
 	background-color: #ffffff;
 	font-family: sans-serif;
-	margin: 0px 0px;
+	margin: 14px 0px;
 }
 
 ul.nav {
-	color: #ffffff;
-	background-color: #f0f0f0;
+	color: #000000;
+	background-color: #f5f5f5;
 	list-style-type: none;
-	margin: 0% -5%;
+	margin: -14px -5%;
 	padding: 0% 7%;
 	width: 3%;
 	height: 1000%;
@@ -39,10 +39,10 @@ h1 {
 	color: #000000;
 }
 
-	.logo {
-		width: 100px;
-		height: 50px
-	}
+.logo {
+	width: auto;
+	height: auto;
+}
 
 h4 {
 	margin: 0% 14%;
@@ -83,23 +83,18 @@ dd {
 	margin: 0% 0%;
 }	
 
-@media (max-width: 720px) {
-
+@media (max-width: 720px) (orientation: portrait) {
 	body {
-		margin: 5px 0px;
+		margin: 0px 0px;
 	}
-
 	ul.nav {
 		position: static;
 		border-right: 0px;
 		margin: 0px 0px;
 		padding: 10px 15px;
-		width: 1000px;
-	}
-
-	.logo {
-		width: 50px;
-		height: 50px
+		width: 100%;
+		border-right: 0px none;
+		border-bottom: 1px solid cornflowerblue;
 	}
 
 	h1 {

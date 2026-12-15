@@ -83,7 +83,7 @@ dd {
 	margin: 0% 0%;
 }	
 
-@media (max-width: 720px) (orientation: portrait) {
+@media (orientation: portrait) {
 	body {
 		margin: 0px 0px;
 	}

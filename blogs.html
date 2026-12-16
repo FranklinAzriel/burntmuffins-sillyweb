@@ -2,7 +2,9 @@
 <html>
 <head>
   <link rel="stylesheet" href="style.css"/>
+  <link rel="icon" type="image/png" href="assets/favicon.png">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>mini blogs</title>
   <style>
 	h4 {
 		color: #ffffff;
@@ -14,35 +16,57 @@
 		width: 70%;
 		height: auto;
 	}
-	
-	.blogs {
-		margin-left: 5px;
+
+	div {
+		border: 1px solid lightgreen;
+		background-color: cornflowerblue;
+		color: #ffffff;
 	}
+	
   </style>
 </head>
 <body>
 
   <ul class="nav">
-	<img class=logo src="assets/hamster2.gif"></img>
-	<li><a href="index.html">homepage</a></li>
-	<li><a href="aboutme.html">about me</a></li>
-	<li><a class=selected href="blogs.html"><u>mini blogs</u></a></li>
+	<img class=logo src="assets/hamster2.gif">
+	<li><a class="nav" href="index.html">homepage</a></li>
+	<li><a class="nav" href="aboutme.html">about me</a></li>
+	<li><a class="nav" href="blogs.html"><u>mini blogs</u></a></li>
 	
-	<li class="blogs">
-		<a href="blogs.html#blogs???">
+	<li class="morecontent">
+		<a class="nav" href="blogs.html#16/12/2026">
+			> School in 2 weeks
+		</a>
+	</li>
+
+	<li class="morecontent">
+		<a class="nav" href="blogs.html#15/12/2026">
 			> Blogs???
 		</a>
 	</li>
   </ul>
 
+  <!-- The Blogs -->
   <div class="main">
 	<img class="strawberryline" src=assets/line29.gif></img>
-	<div id=blogs???>
+	<div id="16/12/2026">
+		<h4>16th December 2026: School in 2 weeks</h4>
+		<article>
+		There's about 2 weeks left before 2027 comes and school starts.. I don't wanna go back, I like staying at home ://
+		</article>
+	</div>
+
+	<div id="15/12/2026">
 		<h4>15th December 2026: Blogs???</h4>
+		<article>
 		Look! guys! there's blogs here now??? <br>
 		I worked on making this website actually usable from morning till evening today. <br>
 		Infact, this website is now properly scaled on mobile! Amazing, is it not? <br>
+		</article>
 	</div>
   </div>
+
+  <footer><img src="assets/bloombit.gif"><img src="assets/hostedbygithub.gif"><img src="assets/bykoko.gif"></footer>
+
 </body>
 </html>
